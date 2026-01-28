@@ -20,7 +20,7 @@ DB_CONFIG = {
     'port': 13837,
     'database': 'defaultdb',
     'user': 'avnadmin',
-    'password': 'AVNS_PS0cT7HmCXugiWhxY8M',
+    'password': 'AVNS_x4dcuK3Wj0xqSmKlyUx',
     'sslmode': 'require'
 }
 
